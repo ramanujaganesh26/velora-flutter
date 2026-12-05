@@ -2,7 +2,11 @@
 
 **Valence** is a calm, architectural personal finance mobile application built with Flutter and Dart. Designed around a neutral-first visual system with Indian Rupee (`₹` / `INR`) formatting, it delivers real local cashflow tracking, interactive custom-painted analytics, card controls, savings vaults, and seamless Light, Dark, and System appearance modes.
 
-- **Demo Video**: [`docs/demo/valence_demo.mp4`](docs/demo/valence_demo.mp4)
+<p align="center">
+  <img src="docs/demo/valence_demo.gif" width="320" alt="Valence App Walkthrough" />
+</p>
+
+- **Full-Resolution Recording**: [`docs/demo/valence_demo.mp4`](docs/demo/valence_demo.mp4)
 - **Design System Spec**: [`docs/design-system.md`](docs/design-system.md)
 
 ---
